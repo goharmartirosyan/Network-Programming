@@ -1,0 +1,2 @@
+My first experiment|sine|440
+My second experiment|square|220

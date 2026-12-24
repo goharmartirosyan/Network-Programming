@@ -1,0 +1,9 @@
+1. The child closes the listening socket because it only handles one connected client and does not need to accept new connections. The parent closes the accepted client socket because the child is responsible for that client, while the parent must keep the listening socket open to accept more clients.
+
+2. `SIGCHLD` is sent to the parent when a child process exits or changes state. The handler uses `waitpid()` to collect finished child processes so they do not become zombies. `WNOHANG` makes `waitpid()` return immediately instead of blocking if no child has exited yet.
+
+3. `EINTR` means a system call was interrupted by a signal. If Ctrl+C arrives while the server is blocked in `accept()`, the `SIGINT` handler should run, set the stopping flag, close the listening socket, and the server should exit cleanly.
+
+4. With two clients connected to the forking `server`, `pstree` or `ps` showed one parent server process and two child server processes. With `poll_server`, it showed only one server process and no child processes.
+
+5. `poll_server` keeps all client sockets in an array and uses `poll()` to check which socket is ready. It can then handle whichever client has sent data, so one process can manage multiple clients without using `fork()`.

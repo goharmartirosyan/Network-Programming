@@ -1,0 +1,116 @@
+NOTICE * :*** Looking up your hostname and checking ident
+NOTICE * :*** Found your hostname: localhost
+NOTICE * :*** No ident response
+:the.hell.am 001 gohar :Welcome to the Internet Relay Network gohar!~gohar@localhost
+:the.hell.am 002 gohar :Your host is the.hell.am, running version ngircd-27 (x86_64/pc/linux-gnu)
+:the.hell.am 003 gohar :This server has been started Fri Oct 02 2026 at 03:19:25 (+04)
+:the.hell.am 004 gohar the.hell.am ngircd-27 abBcCFiIoqrRswx abehiIklmMnoOPqQrRstvVz
+:the.hell.am 005 gohar RFC2812 IRCD=ngIRCd CHARSET=UTF-8 CASEMAPPING=ascii PREFIX=(qaohv)~&@%+ CHANTYPES=#&+ CHANMODES=beI,k,l,imMnOPQRstVz CHANLIMIT=#&+:10 :are supported on this server
+:the.hell.am 005 gohar CHANNELLEN=50 NICKLEN=9 TOPICLEN=490 AWAYLEN=127 KICKLEN=400 MODES=5 MAXLIST=beI:50 EXCEPTS=e INVEX=I PENALTY FNC :are supported on this server
+:the.hell.am 251 gohar :There are 12 users and 0 services on 1 servers
+:the.hell.am 252 gohar 1 :operator(s) online
+:the.hell.am 254 gohar 3 :channels formed
+:the.hell.am 255 gohar :I have 12 users, 0 services and 0 servers
+:the.hell.am 265 gohar 12 14 :Current local users: 12, Max: 14
+:the.hell.am 266 gohar 12 14 :Current global users: 12, Max: 14
+:the.hell.am 250 gohar :Highest connection count: 14 (677 connections received)
+:the.hell.am 375 gohar :- the.hell.am message of the day
+:the.hell.am 372 gohar :- **************************************************
+:the.hell.am 372 gohar :- *             H    E    L    L    O              *
+:the.hell.am 372 gohar :- *  This is a private irc server. Please contact  *
+:the.hell.am 372 gohar :- *  the admin of the server for any questions or  *
+:the.hell.am 372 gohar :- *  issues.                                       *
+:the.hell.am 372 gohar :- **************************************************
+:the.hell.am 372 gohar :- *  The software was provided as a package of     *
+:the.hell.am 372 gohar :- *  Debian GNU/Linux <https://www.debian.org/>.   *
+:the.hell.am 372 gohar :- *  However, Debian has no control over this      *
+:the.hell.am 372 gohar :- *  server.                                       *
+:the.hell.am 372 gohar :- **************************************************
+:the.hell.am 376 gohar :End of MOTD command
+:gohar!~gohar@localhost JOIN :#auanet26
+:the.hell.am 332 gohar #auanet26 :"Network Programming IRC lab"
+:the.hell.am 333 gohar #auanet26 -Server- 1790896765
+:the.hell.am 353 gohar = #auanet26 :gohar Apye your_nick mery aniii bob @norayr
+:the.hell.am 366 gohar #auanet26 :End of NAMES list
+:hrach!~hrach@localhost JOIN :#auanet26
+PRIVMSG #auanet26 :hello there, I am gohar
+:norayr!~norayr@149.88.24.190 PRIVMSG #auanet26 :o/
+POMG ::norayr!~norayr@149.88.24.190 MODE #auanet26 +o gohar
+:norayr!~norayr@149.88.24.190 MODE #auanet26 +o aniii
+:your_nick!~your_nick@localhost QUIT :"switching IRC server"
+:lilia!~lilia@localhost JOIN :#auanet26
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :hello there, I am dav-dev-dot
+:lilia!~lilia@localhost PRIVMSG #auanet26 :hello there
+:hrach!~hrach@localhost PRIVMSG #auanet26 :hello there, I am HPRIVMSG #auanet26 :hello there, I am HrPRIVMSG #auanet26 :hello there, I am I
+:emil_aua!~emil_aua@localhost JOIN :#auanet26
+:lilia!~lilia@localhost PRIVMSG gohar :HIIIIIII
+:khor_aua!~khor_aua@localhost JOIN :#auanet26
+KICK #auanet26 somone
+:the.hell.am 401 gohar #auanet26 :No such nick or channel name
+:c_kirk!~areg@109.75.34.184 NICK :big_jeff
+:emil_aua!~emil_aua@localhost PRIVMSG #auanet26 :hello there, I am EmilAzatyan
+:roland!~roland@localhost JOIN :#auanet26
+:the.hell.am 461 gohar PRIVMSG :Syntax error
+:norayr!~norayr@149.88.24.190 MODE #auanet26 +o lilia
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠤⠀⠄⢀⠀⠀⠀⠀⠀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⠀⡠⢧⣾⣷⣿⣿⣵⣿⣄⠀⠀⠀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⢰⢱⡿⠟⠛⠛⠉⠙⢿⣿⠀⠀⠀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⢸⣿⡇⣤⣤⡀⢠⡄⣸⢿⠀⠀⠀⠀⠀⠀
+:aniii!~your_nick@localhost KICK #auanet26 hrach :aniii
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⢨⡼⡇⠈⠉⣡⠀⠉⢈⣞⠀⠀⠀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⠈⠱⢢⡄⠀⣬⣤⠀⣾⠋⠀⠀⠀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⠀⠀⠀⢀⡎⡇⠀⠈⣿⢻⡋⠀⠀⠀⠀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⠀⠀⠀⠀⣀⣤⣶⣿⣧⢃⠀⠠⣶⣿⢻⣶⣤⣤⣀⠀⠀⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⢀⣤⣶⣿⣿⣿⣿⣿⣿⡤⠱⢀⣹⠋⠈⣿⣿⣿⣿⣿⣦⠀
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⣾⣿⣿⣿⣿⡿⢛⣿⣿⣧⣔⣂⣄⠠⣴⣿⣿⣿⣿⣿⣿⡇
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⡿⣿⣿⣿⣿⣳⠫⠈⣙⣻⡧⠔⢺⣛⣿⣿⣿⣿⣿⣿⣿⡇
+:Apye!~Apye@5.77.254.89 PRIVMSG #auanet26 :⣿⣿⣿⣿⣿⠄⠀⢀⣨⣿⡯⠭⢭⣶⣿⣿⣿⣿⣿⣿⣿⡇
+:roland!~roland@localhost PRIVMSG #auanet26 :hello there, I am rolandmargaryan
+:hrach!~hrach@localhost JOIN :#auanet26
+:aniii!~your_nick@localhost TOPIC #auanet26 :New topic text
+:aniii!~your_nick@localhost TOPIC #auanet26 :another new topic ig!
+:bob!~bob@localhost QUIT :Client closed connection
+:the.hell.am 311 gohar lilia ~lilia localhost * :lilia
+:the.hell.am 312 gohar lilia the.hell.am :"IRC lab server"
+:the.hell.am 319 gohar lilia :@#auanet26
+:the.hell.am 317 gohar lilia 104 1790936004 :seconds idle, signon time
+:the.hell.am 318 gohar lilia :End of WHOIS list
+:the.hell.am 311 gohar lilia ~lilia localhost * :lilia
+:the.hell.am 312 gohar lilia the.hell.am :"IRC lab server"
+:the.hell.am 319 gohar lilia :@#auanet26
+:the.hell.am 317 gohar lilia 112 1790936004 :seconds idle, signon time
+:the.hell.am 318 gohar lilia :End of WHOIS list
+:ss!~mylogin@localhost JOIN :#auanet26
+:norayr!~norayr@149.88.24.190 MODE #auanet26 +o ss
+:areg!~areg@109.75.34.184 JOIN :#auanet26
+:areg!~areg@109.75.34.184 NICK :jeffrey
+:lilia!~lilia@localhost QUIT :Ping timeout: 20 seconds
+:jeffrey!~areg@109.75.34.184 PRIVMSG #auanet26 :hello friends
+:jeffrey!~areg@109.75.34.184 NICK :c_kirk
+:c_kirk!~areg@109.75.34.184 PRIVMSG #auanet26 :hello
+:hrach!~hrach@localhost QUIT :Client closed connection
+:ss!~mylogin@localhost PRIVMSG #auanet26 :hello there, I am samvel-sardaryan
+:the.hell.am 401 gohar #auanet26 :No such nick or channel name
+:c_kirk!~areg@109.75.34.184 NICK :big_jeff
+:Apye!~Apye@5.77.254.89 QUIT :Ping timeout: 20 seconds
+:lilia!~lilia@localhost JOIN :#auanet26
+:ss!~mylogin@localhost NICK :samvels
+:roland!~roland@localhost QUIT :Ping timeout: 20 seconds
+:big_jeff!~areg@109.75.34.184 PRIVMSG #auanet26 :anyone wanna come to my island?
+:emil_aua!~emil_aua@localhost QUIT :Ping timeout: 20 seconds
+:lilia!~lilia@localhost PRIVMSG #auanet26 :hello there,
+:norayr!~norayr@149.88.24.190 PRIVMSG #auanet26 :o/
+:norayr!~norayr@149.88.24.190 PRIVMSG #auanet26 :\o/
+:epstein!~epstein@localhost JOIN :#auanet26
+:big_jeff!~areg@109.75.34.184 NICK :elon
+:epstein!~epstein@localhost PRIVMSG #auanet26 :aaa
+:mery!~mery@localhost QUIT :Client closed connection
+:aniii!~your_nick@localhost QUIT :Client closed connection
+:Bill_G!~Bill_G@localhost JOIN :#auanet26
+:khor_aua!~khor_aua@localhost PART #auanet26 :done
+:elon!~areg@109.75.34.184 PRIVMSG #auanet26 :the gang is here
+:elon!~areg@109.75.34.184 PRIVMSG #auanet26 :lets go
+:elon!~areg@109.75.34.184 PRIVMSG #auanet26 :the island is waiting
+:the.hell.am 482 gohar #auanet26 :You are not channel operator
+:samvels!~mylogin@localhost KICK #auanet26 gohar :idk
+:lilia!~lilia@localhost PRIVMSG gohar :HIIIIIIPRIVMSG gohar :PRIVMSG gohar :Vonc es?

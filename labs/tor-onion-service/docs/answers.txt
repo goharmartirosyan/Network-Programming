@@ -1,0 +1,9 @@
+1.  Port `80` is the port visitors use at your onion address. Tor forwards their requests to your local web server on `127.0.0.1:8000`.
+
+2.  `127.0.0.1` means “this device.” On your Mac, it reaches your Mac; on your phone, it refers to the phone itself. Your `.onion` address identifies your service through Tor and allows other devices connected to Tor to reach it.
+
+3. Your Mac makes outbound connections to the Tor network. Your phone also connects to Tor, and Tor joins their circuits through a rendezvous point. The phone never needs to connect directly to your Mac’s public IP address.
+
+4.  A service manager runs Tor in the background, independently of your terminal, and can start it automatically at boot. It may use a different account, configuration file, data directory, and logging location. Your web server must also remain running.
+
+5. It contains the onion hostname and cryptographic identity files. For a v3 service, these include `hostname`, `hs_ed25519_public_key`, and `hs_ed25519_secret_key`. **The secret-key file must remain private.** You can share `hostname`, but do not submit the entire directory. Keeping the same identity preserves your onion address.

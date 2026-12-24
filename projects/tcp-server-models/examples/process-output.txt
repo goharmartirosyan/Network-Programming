@@ -1,0 +1,29 @@
+when both connected
+  PID  PPID STAT CMD
+20450 16472 S+   ./server
+20462 20450 S+    \_ ./server
+20468 20450 S+    \_ ./server
+
+when one is connected
+ PID  PPID STAT CMD
+20450 16472 S+   ./server
+20462 20450 S+    \_ ./server
+
+output ctrl+C
+
+SIGINT caught
+parent: listening socket closed, server exiting
+
+poll_server - when both are connected
+
+  PID  PPID STAT CMD
+21314 16472 S+   ./poll_server
+
+poll_server - when one is connected
+
+  PID  PPID STAT CMD
+21314 16472 S+   ./poll_server
+
+poll_server output ctrl+C
+SIGINT caught
+server: sockets closed, exiting

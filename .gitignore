@@ -1,0 +1,15 @@
+# Local original coursework and its independent Git repositories
+/.archive/
+
+# Generated files
+**/build/
+__pycache__/
+*.py[cod]
+*.o
+*.class
+*.dSYM/
+.DS_Store
+
+# Tor runtime data and service identity
+**/tor-data/
+**/onion-service/

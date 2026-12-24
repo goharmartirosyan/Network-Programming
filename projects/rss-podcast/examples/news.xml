@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>gohar_martirosyan's little RSS feed</title>
+    <link>http://the.hell.am/~gohar_martirosyan/</link>
+    <description>News published from a Unix shell</description>
+    <language>en</language>
+    <item>
+      <title>gohar_martirosyan: My second  post</title>
+      <description>Something interesting 2.</description>
+      <guid isPermaLink="false">http://the.hell.am/~gohar_martirosyan/news-item-2</guid>
+    </item>
+    <item>
+      <title>gohar_martirosyan: My first post</title>
+      <description>Something interesting.</description>
+      <guid isPermaLink="false">http://the.hell.am/~gohar_martirosyan/news-item-1</guid>
+    </item>
+  </channel>
+</rss>

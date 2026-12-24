@@ -1,0 +1,7 @@
+I compiled the server and client using make.
+
+I started the server using ./server and connected multiple clients using ./client.
+
+I sent the message hello and verified that the server decrypted it correctly using XOR key 42.
+
+I tested SIGINT by pressing Ctrl+C in the server terminal while clients were connected. The server exited cleanly.
